@@ -1,0 +1,12 @@
+.DS_Store
+
+# Compiled attacker binaries
+lab-files/ex3_reflected
+lab-files/ex3_stored
+lab-files/ex3_dom
+lab-files/ex3_db_insert_stored
+
+# Stolen pages produced at runtime
+spoofed-reflected.txt
+spoofed-stored.txt
+spoofed-dom.txt
