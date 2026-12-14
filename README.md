@@ -51,10 +51,14 @@ file and the matching payload URL.
 
 1. Start the VM (login `XSSEnv` / `5260`).
 2. Copy the attacker files into the mounted directories on the VM:
-   - server code → `/home/xssenv/Desktop/attackerServer`
-     (visible in the server container at `/tmp/attackerServer`)
-   - client code → `/home/xssenv/Desktop/attackerClient`
-     (visible in the client container at `/tmp/attackerClient`)
+   - `/home/xssenv/Desktop/attackerServer` (visible in the server container at
+     `/tmp/attackerServer`):
+     `ex3_reflected.c`, `ex3_stored.c`, `ex3_dom.c`
+   - `/home/xssenv/Desktop/attackerClient` (visible in the client container at
+     `/tmp/attackerClient`):
+     `ex3_db_insert_stored.c`
+   - The `url_reflected.txt` / `url_dom.txt` files do **not** go in a container —
+     they are just URLs you paste into Firefox; keep them anywhere on the VM.
 3. Start the containers:
    ```sh
    docker start vapp              # web server
